@@ -5,7 +5,7 @@ const path = require("node:path");
 
 const root = path.join(__dirname, "..");
 const html = fs.readFileSync(path.join(root, "onebyone.html"), "utf8");
-const INSCRICAO = "https://eon-store.netlify.app/inscricao/onebyone2026";
+const INSCRICAO = "https://app.enduranceon.com.br/inscricao/onebyone2026";
 
 // Texto visível (sem tags nem comentários) para procurar termos proibidos.
 const text = html
