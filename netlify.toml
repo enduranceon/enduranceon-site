@@ -1,5 +1,30 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
+# O login da equipe usa sua própria origem. Nas prévias, /app continua local.
+[[redirects]]
+from = "https://www.enduranceon.com.br/app"
+to = "https://app.enduranceon.com.br/"
+status = 302
+force = true
+
+[[redirects]]
+from = "https://www.enduranceon.com.br/app/*"
+to = "https://app.enduranceon.com.br/:splat"
+status = 302
+force = true
+
+[[redirects]]
+from = "https://enduranceon.com.br/app"
+to = "https://app.enduranceon.com.br/"
+status = 302
+force = true
+
+[[redirects]]
+from = "https://enduranceon.com.br/app/*"
+to = "https://app.enduranceon.com.br/:splat"
+status = 302
+force = true
+
 # Redirecionamentos do site (troca de 29/10/2026).
 # URLs novas e curtas (/calendario, /treinos-coletivos, /parceiros, /contato, /treinador-<nome>);
 # as antigas redirecionam para elas com 301 (force = true: vale mesmo que o arquivo antigo ainda exista).
